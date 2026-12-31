@@ -12,7 +12,7 @@ source:
   sha256: 236576d2c20007e920fe7e39f8bed27163c253a1d10a6b92e2fc42e7dd1afe26
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
@@ -28,7 +28,6 @@ requirements:
     - r-dtw
     - r-forecast
     - r-locpol
-    - r-longitudinaldata
     - r-pdc
   run:
     - r-base
@@ -37,7 +36,6 @@ requirements:
     - r-dtw
     - r-forecast
     - r-locpol
-    - r-longitudinaldata
     - r-pdc
 
 test:
